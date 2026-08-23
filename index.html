@@ -1473,7 +1473,7 @@
                 // Parse CSV line (handle commas in quoted fields)
                 const values = parseCSVLine(line);
                 
-                if (values.length < 2 || !values[1]) continue; // Skip if no name
+                if (values.length < 13 || !values[1]) continue; // Skip if no name
                 
                 const student = {
                     rollNo: values[0] || i,
