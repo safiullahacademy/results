@@ -10,8 +10,8 @@
     <!-- Open Graph Meta Tags for WhatsApp & Social Media Preview -->
     <meta property="og:title" content="Lt. Safiullah (Shaheed) Education Academy" />
     <meta property="og:description" content="Learning Today, Leading Tomorrow - Official Website" />
-    <meta property="og:image" content="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/logo.png" />
-    <meta property="og:url" content="https://YOUR-USERNAME.github.io/YOUR-REPO-NAME/" />
+    <meta property="og:image" content="https://safiullahacademy.github.io/results/logo.png" />
+    <meta property="og:url" content="https://safiullahacademy.github.io/results/>
     <meta property="og:type" content="website" />
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -245,11 +245,11 @@ const CONFIG = {
   TAGLINE: "Result Portal",
   EXAM: "2nd Session - 2026-27 1st FLP Result",
   LOADER_IMAGE: "loader.png",   // loader wali tasveer (isi folder me rakhein)
-  LOGO: "",                      // optional: chhota logo, jaise "logo.png"
+  LOGO: "logo.png",                      // optional: chhota logo, jaise "logo.png"
   NO_GRADE_GPA: ["Class 10","Class 12"],   // in classes me Grade aur GPA nahi dikhenge
   SUBJECT_TOTAL: 60,            // har subject ke total marks (progress bar ke liye)
   MIN_LOADING_MS: 5000,
-  MARQUEE: "Welcome to Lt. Safiullah (Shaheed) Education Academy, Quetta — Learning Today, Leading Tomorrow. Our dedicated faculty, modern computer lab and disciplined environment help every student reach their full potential. Admissions are open.For more information contact 03366615550. Congratulations to all successful students!"
+  MARQUEE: "Welcome to Lt. Safiullah (Shaheed) Education Academy, Quetta — Learning Today, Leading Tomorrow. Our dedicated faculty, modern computer lab and disciplined environment help every student reach their full potential. Admissions are open.For more information contact 03366615550."
 };
 </script>
 
@@ -362,7 +362,7 @@ async function loadTab(cls){
     DB[cls]=toRows(t);
   }catch(e){
     DB[cls]=[];
-    ERR[cls]=cls+": data could not be loaded. Share the sheet as 'Anyone with the link - Viewer' and check its ID and tab name/gid in CONFIG.";
+    ERR[cls]=cls+": Err Contact Admin";
   }
 }
 
